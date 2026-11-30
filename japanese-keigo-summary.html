@@ -1,0 +1,1110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>日语敬語框架总结</title>
+<link rel="icon" type="image/svg+xml" href="public/logo.svg">
+
+<!-- 通用 SEO -->
+<meta name="description" content="日语敬語框架总结：一张图梳理尊敬語、謙譲語 I/II、丁寧語、美化語四大分类，含特殊动词敬語对照表、おっしゃる・いらっしゃる・召し上がる等重点动词详解、二重敬語特例与常用句型。根据课堂讲义整理。" />
+<meta name="keywords" content="日语敬语,日语敬語,尊敬语,尊敬語,谦让语,謙譲語,丁宁语,丁寧語,美化语,美化語,二重敬语,二重敬語,おっしゃる,いらっしゃる,召し上がる,なさる,くださる,丁重語,敬語連結,常用句型,日语学习" />
+<meta name="author" content="圆圆的日语教室" />
+
+<!-- Open Graph（通用 / Facebook / LinkedIn 等） -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="日语敬語框架总结" />
+<meta property="og:title" content="日语敬語框架总结" />
+<meta property="og:description" content="梳理尊敬語、謙譲語 I/II、丁寧語、美化語四大分类，含特殊动词对照表、二重敬語特例与常用句型。" />
+<meta property="og:url" content="https://condorheroblog.github.io/japanese-verb-conjugation/japanese-keigo-summary.html" />
+<meta property="og:image" content="https://condorheroblog.github.io/japanese-verb-conjugation/public/og-image-keigo.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="日语敬語框架总结" />
+<meta property="og:locale" content="zh_CN" />
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="日语敬語框架总结" />
+<meta name="twitter:description" content="梳理尊敬語、謙譲語 I/II、丁寧語、美化語四大分类，含特殊动词对照表、二重敬語特例与常用句型。" />
+<meta name="twitter:image" content="https://condorheroblog.github.io/japanese-verb-conjugation/public/og-image-keigo.jpg" />
+<meta name="twitter:image:alt" content="日语敬語框架总结" />
+<style>
+  /* ========== 全局基础样式 ========== */
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: linear-gradient(135deg, #f5f7fa 0%, #e8ecf3 100%);
+    color: #2c3e50;
+    line-height: 1.7;
+    padding: 20px 10px 60px;
+  }
+
+  /* ========== 顶部 ========== */
+  .page-header {
+    max-width: 960px;
+    margin: 0 auto 28px;
+    padding: 28px 24px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #fff;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(102,126,234,0.25);
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .page-header-content { flex: 1; min-width: 0; }
+  .page-header h1 {
+    margin: 0 0 8px;
+    font-size: 26px;
+    letter-spacing: 1px;
+  }
+  .page-header p {
+    margin: 0;
+    opacity: 0.92;
+    font-size: 14px;
+  }
+  .page-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+    flex-wrap: wrap;
+  }
+  .page-header .nav-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(255,255,255,0.18);
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 6px 14px;
+    border: 1px solid rgba(255,255,255,0.4);
+    border-radius: 999px;
+    transition: background-color .15s, border-color .15s;
+    white-space: nowrap;
+  }
+  .page-header .nav-link:hover {
+    background: rgba(255,255,255,0.3);
+    border-color: #fff;
+  }
+  .page-header .github-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255,255,255,0.18);
+    color: #fff;
+    fill: #fff;
+    text-decoration: none;
+    width: 38px;
+    height: 38px;
+    border: 1px solid rgba(255,255,255,0.4);
+    border-radius: 50%;
+    transition: background-color .15s, border-color .15s;
+  }
+  .page-header .github-link:hover {
+    background: rgba(255,255,255,0.3);
+    border-color: #fff;
+  }
+  .page-header .github-link svg { width: 20px; height: 20px; display: block; }
+
+  /* ========== 卡片截图按钮 ========== */
+  .shot-btn {
+    appearance: none;
+    border: 1px solid rgba(255,255,255,0.4);
+    background: rgba(255,255,255,0.18);
+    color: #fff;
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background .15s, border-color .15s, transform .1s;
+  }
+  .shot-btn:hover { background: rgba(255,255,255,0.3); border-color: #fff; }
+  .shot-btn:active { transform: scale(0.94); }
+  .shot-btn[disabled] { opacity: .5; cursor: wait; }
+  .shot-btn svg { width: 16px; height: 16px; display: block; }
+  .card-header.light-text .shot-btn {
+    border-color: rgba(0,0,0,0.25);
+    background: rgba(0,0,0,0.06);
+    color: #2c3e50;
+  }
+  .card-header.light-text .shot-btn:hover {
+    background: rgba(0,0,0,0.14);
+    border-color: #2c3e50;
+  }
+
+  /* ========== 颜色图例 ========== */
+  .legend {
+    max-width: 960px;
+    margin: 0 auto 28px;
+    background: #fff;
+    padding: 20px 24px;
+    border-radius: 14px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+  }
+  .legend h2 {
+    margin: 0 0 14px;
+    font-size: 18px;
+    color: #2c3e50;
+  }
+  .legend-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 10px;
+  }
+  .legend-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    background: #f8f9fa;
+    font-size: 13px;
+  }
+  .legend-dot {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  /* ========== 目录 TOC ========== */
+  .toc {
+    max-width: 960px;
+    margin: 0 auto 28px;
+    background: #fff;
+    padding: 20px 24px;
+    border-radius: 14px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+  }
+  .toc h2 {
+    margin: 0 0 14px;
+    font-size: 18px;
+    color: #2c3e50;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .toc-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 8px;
+  }
+  .toc-list a {
+    display: block;
+    padding: 10px 14px;
+    text-decoration: none;
+    color: #495057;
+    border-radius: 8px;
+    border-left: 4px solid #ccc;
+    background: #f8f9fa;
+    transition: all 0.2s ease;
+    font-size: 14px;
+  }
+  .toc-list a:hover {
+    background: #eef2ff;
+    transform: translateX(4px);
+  }
+
+  /* ========== 卡片 ========== */
+  .card {
+    max-width: 960px;
+    margin: 0 auto 24px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.07);
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 28px rgba(0,0,0,0.1);
+  }
+  .card-header {
+    padding: 16px 22px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .card-header .lesson {
+    background: rgba(255,255,255,0.25);
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 500;
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+  .card-header.light-text .lesson {
+    background: rgba(0,0,0,0.08);
+  }
+  .card-header .title { flex: 1; }
+  .card-body { padding: 18px 22px 24px; }
+  .card-note {
+    margin: 0 0 14px;
+    padding: 10px 14px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    font-size: 13px;
+    color: #6c757d;
+    border-left: 3px solid #dee2e6;
+  }
+  .card-body h4 {
+    margin: 18px 0 10px;
+    font-size: 15px;
+    color: #2c3e50;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .card-body h4:first-child { margin-top: 0; }
+
+  /* ========== 提示框 ========== */
+  .tip, .warn, .ok {
+    border-radius: 10px;
+    padding: 12px 16px;
+    font-size: 14px;
+    margin: 12px 0;
+  }
+  .tip {
+    background: #eef4ff;
+    border-left: 4px solid #4facfe;
+    color: #35507a;
+  }
+  .warn {
+    background: #fff0f0;
+    border-left: 4px solid #ff6b6b;
+    color: #a13b3b;
+  }
+  .ok {
+    background: #effaf3;
+    border-left: 4px solid #37b26c;
+    color: #276749;
+  }
+  .tip strong, .warn strong, .ok strong { font-weight: 700; }
+  .bad { color: #e03131; font-weight: 700; }
+  .good { color: #2f9e44; font-weight: 700; }
+
+  /* ========== 公式芯片 / 列表 ========== */
+  .formula {
+    display: inline-block;
+    background: #f1f3ff;
+    border: 1px dashed #8a9cf5;
+    color: #4353c8;
+    border-radius: 8px;
+    padding: 2px 10px;
+    font-weight: 700;
+    margin: 2px 0;
+  }
+  .plain-list {
+    margin: 8px 0;
+    padding-left: 22px;
+  }
+  .plain-list li { margin: 6px 0; }
+  .ex-list {
+    list-style: none;
+    margin: 8px 0;
+    padding: 0;
+  }
+  .ex-list li {
+    position: relative;
+    padding: 6px 10px 6px 26px;
+    margin: 6px 0;
+    background: #f8f9fa;
+    border-radius: 8px;
+    font-size: 14px;
+  }
+  .ex-list li::before {
+    content: "▸";
+    position: absolute;
+    left: 10px;
+    color: #7c8cf8;
+  }
+  .reading { color: #868e96; font-size: 12px; }
+  .arrow { color: #7048e8; font-weight: 700; padding: 0 4px; }
+  .circle-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+    border: 1.5px solid currentColor;
+    border-radius: 50%;
+    font-size: 12px;
+    font-weight: 700;
+    margin-right: 2px;
+  }
+
+  /* ========== 框架树 ========== */
+  .tree {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+    margin: 8px 0 4px;
+  }
+  .tree-root {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #fff;
+    font-weight: 700;
+    font-size: 17px;
+    padding: 10px 34px;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(102,126,234,0.35);
+  }
+  .tree-line { width: 2px; height: 18px; background: #b7c0e8; }
+  .tree-branches {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    width: 100%;
+    position: relative;
+  }
+  .tree-branch {
+    background: #f8f9fa;
+    border: 2px solid #dfe3f5;
+    border-radius: 12px;
+    padding: 12px 8px;
+    text-align: center;
+    font-weight: 700;
+    font-size: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+  .tree-branch .sub {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .tree-branch .sub span {
+    display: block;
+    background: #fff;
+    border: 1px solid #d3d9f2;
+    border-radius: 8px;
+    padding: 5px 4px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #555;
+  }
+  .tree-desc {
+    font-size: 12px;
+    font-weight: 400;
+    color: #868e96;
+    line-height: 1.5;
+  }
+  .tree-branch.b-sonkei { border-color: #f6c343; background: #fff8e6; }
+  .tree-branch.b-kenjo { border-color: #4facfe; background: #eef7ff; }
+  .tree-branch.b-teinei { border-color: #43c98a; background: #edfaf3; }
+  .tree-branch.b-bika { border-color: #ff9a9e; background: #fff3f3; }
+
+  /* ========== 表格 ========== */
+  .table-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin-top: 10px;
+  }
+  .table-title {
+    margin: 16px 0 4px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #495057;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    font-size: 14px;
+  }
+  th, td {
+    border: 1px solid #e9ecef;
+    padding: 10px 12px;
+    text-align: center;
+    white-space: nowrap;
+  }
+  th {
+    background: #f1f3f5;
+    font-weight: 600;
+    color: #495057;
+  }
+  td:first-child {
+    background: #f8f9fa;
+    font-weight: 600;
+    color: #2c3e50;
+  }
+  tr:hover td { background: #f8f9fa; }
+  tr:hover td:first-child { background: #e9ecef; }
+  .dash { color: #adb5bd; font-weight: 700; }
+  .cat-badge {
+    display: inline-block;
+    border-radius: 999px;
+    padding: 2px 10px;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .badge-sonkei { background: #fff3d6; color: #b5790a; border: 1px solid #f0d488; }
+  .badge-kenjo { background: #e6f4ff; color: #1971c2; border: 1px solid #a5d8ff; }
+  .badge-request { background: #f3f0ff; color: #6741d9; border: 1px solid #d0bfff; }
+  .badge-permit { background: #fff0f6; color: #c2255c; border: 1px solid #faa2c1; }
+  .cell-example {
+    white-space: normal;
+    min-width: 220px;
+    text-align: left;
+  }
+
+  /* ========== 颜色体系 ========== */
+  /* 靛蓝 - 框架总览 */
+  .cat-overview .card-header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+  .cat-overview { border-top: 4px solid #667eea; }
+
+  /* 琥珀 - 尊敬語 */
+  .cat-sonkei .card-header { background: linear-gradient(135deg, #f6d365 0%, #fda085 100%); color: #5f3b08; }
+  .cat-sonkei { border-top: 4px solid #f6a94f; }
+
+  /* 蓝色 - 謙譲語 */
+  .cat-kenjo .card-header { background: linear-gradient(135deg, #4facfe 0%, #00c6fb 100%); }
+  .cat-kenjo { border-top: 4px solid #4facfe; }
+
+  /* 绿色 - 丁寧語 */
+  .cat-teinei .card-header { background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); color: #14532d; }
+  .cat-teinei { border-top: 4px solid #37b26c; }
+
+  /* 粉色 - 美化語 */
+  .cat-bika .card-header { background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%); color: #8a2f46; }
+  .cat-bika { border-top: 4px solid #ff9a9e; }
+
+  /* 石灰 - 对照表 */
+  .cat-irregular .card-header { background: linear-gradient(135deg, #8e9eab 0%, #cfd9e3 100%); color: #2c3e50; }
+  .cat-irregular { border-top: 4px solid #8e9eab; }
+
+  /* 青色 - 重点动词 */
+  .cat-detail .card-header { background: linear-gradient(135deg, #43cea2 0%, #185a9d 100%); }
+  .cat-detail { border-top: 4px solid #43cea2; }
+
+  /* 红色 - 二重敬語 */
+  .cat-double .card-header { background: linear-gradient(135deg, #ff6e7f 0%, #ffb199 100%); color: #7a2430; }
+  .cat-double { border-top: 4px solid #ff6e7f; }
+
+  /* 紫色 - 常用句型 */
+  .cat-pattern .card-header { background: linear-gradient(135deg, #a18cd1 0%, #c9b8f0 100%); color: #3b2a72; }
+  .cat-pattern { border-top: 4px solid #a18cd1; }
+
+  /* ========== 页脚 ========== */
+  .copyright {
+    max-width: 960px;
+    margin: 8px auto 0;
+    font-size: 12px;
+    color: #868e96;
+    text-align: center;
+    line-height: 1.8;
+  }
+  .copyright a {
+    color: #667eea;
+    text-decoration: none;
+    border-bottom: 1px dashed #b7c0e8;
+  }
+  .copyright a:hover { color: #4c5fd5; border-bottom-color: #667eea; }
+
+  /* ========== 移动端适配 ========== */
+  @media (max-width: 640px) {
+    body { padding: 12px 6px 40px; }
+    .page-header { padding: 20px 16px; }
+    .page-header h1 { font-size: 20px; }
+    .page-header-actions { width: 100%; justify-content: flex-start; }
+    .page-header .github-link { width: 34px; height: 34px; }
+    .page-header .github-link svg { width: 18px; height: 18px; }
+    .shot-btn { width: 28px; height: 28px; }
+    .shot-btn svg { width: 14px; height: 14px; }
+    .toc, .legend { padding: 16px; }
+    .toc-list { grid-template-columns: 1fr; }
+    .legend-grid { grid-template-columns: 1fr 1fr; }
+    .card-header { padding: 14px; font-size: 16px; gap: 10px; }
+    .card-header .lesson { font-size: 11px; padding: 3px 8px; }
+    .card-body { padding: 14px; }
+    .table-wrap {
+      margin-left: -14px;
+      margin-right: -14px;
+      padding: 0 14px;
+    }
+    table { font-size: 13px; }
+    th, td { padding: 8px 6px; }
+    .tree-branches { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 380px) {
+    th, td { padding: 6px 4px; font-size: 12px; }
+    .legend-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<div class="page-header">
+  <div class="page-header-content">
+    <h1>🙇 日语「敬語」框架总结</h1>
+    <p>尊敬語 · 謙譲語 I/II · 丁寧語 · 美化語 · 特殊动词对照 · 二重敬語 · 常用句型</p>
+  </div>
+  <div class="page-header-actions">
+    <a class="nav-link" href="index.html" title="日语动词活用表">动词活用表</a>
+    <a class="nav-link" href="japanese-judgment-expressions-summary.html" title="日语表判定・表达方式总结">表判定・表达方式</a>
+    <a class="github-link" href="https://github.com/condorheroblog/japanese-verb-conjugation" target="_blank" rel="noopener noreferrer" title="GitHub 仓库" aria-label="GitHub 仓库">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.69-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.84 1.18 3.1 0 4.43-2.7 5.41-5.27 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56C20.21 21.39 23.5 17.08 23.5 12 23.5 5.65 18.35.5 12 .5z"/>
+      </svg>
+    </a>
+  </div>
+</div>
+
+<!-- ========== 颜色图例 ========== -->
+<div class="legend">
+  <h2>🎨 颜色图例（按敬語分类）</h2>
+  <div class="legend-grid">
+    <div class="legend-item"><span class="legend-dot" style="background:#f6a94f"></span>琥珀色 — 尊敬語（抬高对方）</div>
+    <div class="legend-item"><span class="legend-dot" style="background:#4facfe"></span>蓝色 — 謙譲語（压低自己）</div>
+    <div class="legend-item"><span class="legend-dot" style="background:#37b26c"></span>绿色 — 丁寧語（です・ます / ございます）</div>
+    <div class="legend-item"><span class="legend-dot" style="background:#ff9a9e"></span>粉色 — 美化語（お・ご）</div>
+    <div class="legend-item"><span class="legend-dot" style="background:#8e9eab"></span>灰色 — 特殊动词对照表</div>
+    <div class="legend-item"><span class="legend-dot" style="background:#ff6e7f"></span>红色 — 二重敬語（易错点）</div>
+    <div class="legend-item"><span class="legend-dot" style="background:#a18cd1"></span>紫色 — 常用句型</div>
+    <div class="legend-item"><span class="legend-dot" style="background:#667eea"></span>靛蓝色 — 框架总览</div>
+  </div>
+</div>
+
+<!-- ========== 目录 ========== -->
+<div class="toc">
+  <h2>🗂️ 目录</h2>
+  <ul class="toc-list">
+    <li><a href="#sec-overview">敬語整体框架（四大分类）</a></li>
+    <li><a href="#sec-sonkei">尊敬語（そんけいご）</a></li>
+    <li><a href="#sec-kenjo">謙譲語（けんじょうご）I / II</a></li>
+    <li><a href="#sec-teinei">丁寧語（ていねいご）</a></li>
+    <li><a href="#sec-bika">美化語（びかご）</a></li>
+    <li><a href="#sec-irregular">特殊动词敬語对照表</a></li>
+    <li><a href="#sec-detail">重点特殊动词详解</a></li>
+    <li><a href="#sec-double">二重敬語与敬語連結</a></li>
+    <li><a href="#sec-pattern">常用句型总表</a></li>
+  </ul>
+</div>
+
+<!-- ========== 1. 敬語整体框架 ========== -->
+<div class="card cat-overview" id="sec-overview">
+  <div class="card-header">
+    <span class="lesson">框架</span>
+    <span class="title">敬語整体框架</span>
+    <button class="shot-btn" type="button" title="下载该卡片为图片" aria-label="下载该卡片为图片">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+        <circle cx="12" cy="13" r="4"></circle>
+      </svg>
+    </button>
+  </div>
+  <div class="card-body">
+    <div class="tree">
+      <div class="tree-root">敬語</div>
+      <div class="tree-line"></div>
+      <div class="tree-branches">
+        <div class="tree-branch b-sonkei">
+          尊敬語
+          <span class="tree-desc">把对方 / 第三者的行为、事物等放在高位</span>
+        </div>
+        <div class="tree-branch b-kenjo">
+          謙譲語
+          <span class="tree-desc">把自己的行为、状态等放在低位</span>
+          <div class="sub">
+            <span>謙譲語 I</span>
+            <span>謙譲語 II（丁重語）</span>
+          </div>
+        </div>
+        <div class="tree-branch b-teinei">
+          丁寧語
+          <span class="tree-desc">礼貌、认真、委婉</span>
+        </div>
+        <div class="tree-branch b-bika">
+          美化語
+          <span class="tree-desc">用「お・ご」让语言更优美文雅</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== 2. 尊敬語 ========== -->
+<div class="card cat-sonkei" id="sec-sonkei">
+  <div class="card-header light-text">
+    <span class="lesson">分类 1</span>
+    <span class="title">尊敬語（そんけいご）：把对方 / 第三者的行为 / 事物等放在高位</span>
+    <button class="shot-btn" type="button" title="下载该卡片为图片" aria-label="下载该卡片为图片">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+        <circle cx="12" cy="13" r="4"></circle>
+      </svg>
+    </button>
+  </div>
+  <div class="card-body">
+    <h4>① 公式形：<span class="formula">お / ご ～ になる</span></h4>
+    <ul class="plain-list">
+      <li>お使いになる（使う）</li>
+      <li>ご利用になる（利用する）</li>
+    </ul>
+
+    <h4>② 特定形（特殊尊敬动词）</h4>
+    <ul class="ex-list">
+      <li>課長は会議室に <strong>いらっしゃいます</strong>。<span class="reading">（いる）</span></li>
+    </ul>
+
+    <h4>③ 受身形（れる / られる）</h4>
+    <ul class="ex-list">
+      <li>部長は <strong>帰られました</strong>。<span class="reading">（帰る）</span></li>
+    </ul>
+
+    <h4>④ お・ご ＋ 名词等</h4>
+    <ul class="plain-list">
+      <li>お国 ・ お名前</li>
+      <li>ご出席 ・ ご意見</li>
+      <li>方（かた）</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ========== 3. 謙譲語 ========== -->
+<div class="card cat-kenjo" id="sec-kenjo">
+  <div class="card-header">
+    <span class="lesson">分类 2</span>
+    <span class="title">謙譲語（けんじょうご）：把自己的行为 / 状态等放在低位</span>
+    <button class="shot-btn" type="button" title="下载该卡片为图片" aria-label="下载该卡片为图片">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+        <circle cx="12" cy="13" r="4"></circle>
+      </svg>
+    </button>
+  </div>
+  <div class="card-body">
+    <div class="tip">
+      💡 <strong>学习提示：謙譲語 I 与 II 的区别</strong><br>
+      ・<strong>謙譲語 I</strong>：自己的动作有明确的朝向对象，通过压低自己来抬高动作对象（如 伺う・申し上げる・いただく）。<br>
+      ・<strong>謙譲語 II（丁重語）</strong>：动作不直接朝向某人，仅以郑重的语气向听话人表达礼貌（如 参る・申す・おる）。
+    </div>
+
+    <h4>① 公式形：<span class="formula">お / ご ～ する</span></h4>
+    <ul class="ex-list">
+      <li>お持ちします。</li>
+    </ul>
+
+    <h4>② 特定形：<span class="formula">行く・来る</span> <span class="arrow">→</span> <span class="formula">伺う・参る</span></h4>
+    <ul class="ex-list">
+      <li>先生のお宅に <strong>伺います</strong>。</li>
+      <li>明日東京に <strong>参ります</strong>。</li>
+    </ul>
+
+    <h4>③ お・ご ＋ 名词等</h4>
+    <ul class="plain-list">
+      <li>お話 ／ ご相談 ／ 弊社</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ========== 4. 丁寧語 ========== -->
+<div class="card cat-teinei" id="sec-teinei">
+  <div class="card-header light-text">
+    <span class="lesson">分类 3</span>
+    <span class="title">丁寧語（ていねいご）：丁寧＝礼貌、认真、委婉</span>
+    <button class="shot-btn" type="button" title="下载该卡片为图片" aria-label="下载该卡片为图片">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+        <circle cx="12" cy="13" r="4"></circle>
+      </svg>
+    </button>
+  </div>
+  <div class="card-body">
+    <h4>①「です・ます体」</h4>
+    <ul class="ex-list">
+      <li>富士山は とても綺麗<strong>です</strong>。</li>
+    </ul>
+    <div class="tip">
+      💡 1. 对听话人 / 读者表达礼貌；<br>
+      &emsp; 2. 使用范围广。
+    </div>
+
+    <h4>② ございます</h4>
+    <ul class="ex-list">
+      <li>お釣り <strong>でございます</strong>。</li>
+      <li>おいしゅう <strong>ございます</strong>。</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ========== 5. 美化語 ========== -->
+<div class="card cat-bika" id="sec-bika">
+  <div class="card-header light-text">
+    <span class="lesson">分类 4</span>
+    <span class="title">美化語（びかご）：「お・ご」</span>
+    <button class="shot-btn" type="button" title="下载该卡片为图片" aria-label="下载该卡片为图片">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+        <circle cx="12" cy="13" r="4"></circle>
+      </svg>
+    </button>
+  </div>
+  <div class="card-body">
+    <h4>「お」＋ 和語（日本固有词）</h4>
+    <ul class="plain-list">
+      <li>お金 ・ お箸 ・ お肉 ・ お寿司 ・ お薬 ・ お菓子</li>
+    </ul>
+
+    <h4>「ご」＋ 漢語（汉语词）</h4>
+    <ul class="plain-list">
+      <li>ご飯 ・ ご褒美 ・ 御挨拶</li>
+    </ul>
+
+    <h4>→ 例外（汉语词前也用「お」）</h4>
+    <ul class="plain-list">
+      <li>お食事 ・ お天気 ・ お料理 ・ お洗濯 ……</li>
+    </ul>
+
+    <div class="tip">
+      💡 1. 文雅地叙述事物；<br>
+      &emsp; 2. 并非向谁表达敬意，只是让语言更优美文雅。
+    </div>
+  </div>
+</div>
+
+<!-- ========== 6. 特殊动词敬語对照表 ========== -->
+<div class="card cat-irregular" id="sec-irregular">
+  <div class="card-header light-text">
+    <span class="lesson">对照表</span>
+    <span class="title">特殊动词敬語对照表（尊敬語 / 謙譲語 I / 謙譲語 II）</span>
+    <button class="shot-btn" type="button" title="下载该卡片为图片" aria-label="下载该卡片为图片">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+        <circle cx="12" cy="13" r="4"></circle>
+      </svg>
+    </button>
+  </div>
+  <div class="card-body">
+    <p class="table-title">表 1：三类敬語齐全的动词</p>
+    <div class="table-wrap">
+      <table>
+        <tr>
+          <th>原词</th>
+          <th>尊敬語</th>
+          <th>謙譲語 I</th>
+          <th>謙譲語 II</th>
+        </tr>
+        <tr>
+          <td>言う</td>
+          <td>おっしゃる</td>
+          <td>申し上げる / 申す</td>
+          <td>申す</td>
+        </tr>
+        <tr>
+          <td>行く・来る</td>
+          <td>いらっしゃる / おいでになる</td>
+          <td>伺う</td>
+          <td>参る</td>
+        </tr>
+        <tr>
+          <td>いる</td>
+          <td>（お見えになる ・ お越しになる）</td>
+          <td><span class="dash">—</span></td>
+          <td>おる</td>
+        </tr>
+        <tr>
+          <td>見る</td>
+          <td>ご覧になる</td>
+          <td>拝見する</td>
+          <td><span class="dash">—</span></td>
+        </tr>
+        <tr>
+          <td>する</td>
+          <td>なさる</td>
+          <td>いたす</td>
+          <td><span class="dash">—</span></td>
+        </tr>
+        <tr>
+          <td>食べる・飲む</td>
+          <td>召し上がる</td>
+          <td>いただく</td>
+          <td><span class="dash">—</span></td>
+        </tr>
+        <tr>
+          <td>知っている</td>
+          <td>ご存知だ</td>
+          <td>存じている</td>
+          <td><span class="dash">—</span></td>
+        </tr>
+        <tr>
+          <td>寝る</td>
+          <td>お休みになる</td>
+          <td><span class="dash">—</span></td>
+          <td><span class="dash">—</span></td>
+        </tr>
+        <tr>
+          <td>くれる</td>
+          <td>くださる</td>
+          <td><span class="dash">—</span></td>
+          <td><span class="dash">—</span></td>
+        </tr>
+      </table>
+    </div>
+
+    <p class="table-title">表 2：只有謙譲語形式的动词</p>
+    <div class="table-wrap">
+      <table>
+        <tr>
+          <th>原词</th>
+          <th>尊敬語</th>
+          <th>謙譲語</th>
+        </tr>
+        <tr>
+          <td>あげる</td>
+          <td><span class="dash">—</span></td>
+          <td>差し上げる</td>
+        </tr>
+        <tr>
+          <td>もらう</td>
+          <td><span class="dash">—</span></td>
+          <td>いただく</td>
+        </tr>
+        <tr>
+          <td>会う</td>
+          <td><span class="dash">—</span></td>
+          <td>お目にかかる</td>
+        </tr>
+        <tr>
+          <td>思う</td>
+          <td><span class="dash">—</span></td>
+          <td>存じる</td>
+        </tr>
+        <tr>
+          <td>借りる</td>
+          <td><span class="dash">—</span></td>
+          <td>拝借する</td>
+        </tr>
+        <tr>
+          <td>聞く</td>
+          <td><span class="dash">—</span></td>
+          <td>（先生から）うかがう</td>
+        </tr>
+        <tr>
+          <td>質問する</td>
+          <td><span class="dash">—</span></td>
+          <td>（先生に）うかがう</td>
+        </tr>
+        <tr>
+          <td>訪問する</td>
+          <td><span class="dash">—</span></td>
+          <td>（お宅に）うかがう</td>
+        </tr>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- ========== 7. 重点特殊动词详解 ========== -->
+<div class="card cat-detail" id="sec-detail">
+  <div class="card-header">
+    <span class="lesson">重点词</span>
+    <span class="title">重点特殊动词详解</span>
+    <button class="shot-btn" type="button" title="下载该卡片为图片" aria-label="下载该卡片为图片">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+        <circle cx="12" cy="13" r="4"></circle>
+      </svg>
+    </button>
+  </div>
+  <div class="card-body">
+    <h4>● おっしゃる <span class="circle-num">3</span> <span class="reading">（言う 的尊敬語）</span></h4>
+    <ul class="ex-list">
+      <li>確かに、先生の<strong>おっしゃる</strong>通（とお）りです。</li>
+    </ul>
+
+    <h4>● いらっしゃる <span class="circle-num">4</span> <span class="reading">（行く / 来る / いる 的尊敬語）</span></h4>
+    <p class="card-note">可承接句型：「～ている」「～ていく / くる」「～てある」「～です」</p>
+    <ul class="ex-list">
+      <li>森さん<strong>でいらっしゃいます</strong>か？</li>
+      <li>寒く<strong>ていらっしゃいます</strong>か？</li>
+      <li>元気<strong>でいらっしゃいます</strong>か？</li>
+      <li>睡眠は十分にとれ<strong>ていらっしゃいます</strong>か。</li>
+    </ul>
+
+    <h4>● 召し上がる（めしあがる）<span class="circle-num">4</span> <span class="reading">（食べる / 飲む 的尊敬語）</span></h4>
+    <ul class="ex-list">
+      <li>食べる・飲む <span class="arrow">→</span> <strong>召し上がる</strong></li>
+      <li>つまらないものですが、どうぞ<strong>お召し上がりください</strong>。</li>
+    </ul>
+    <div class="tip">
+      💡「お召し上がりください」属于二重敬語中的「言語の揺れ」特例，习惯上保留使用，详见<a href="#sec-double">二重敬語卡片</a>。
+    </div>
+
+    <h4>● お / ご ～ なさる <span class="reading">（する 的尊敬語句型）</span></h4>
+    <ul class="ex-list">
+      <li>レジ袋を<strong>ご利用なさいます</strong>か。</li>
+      <li><strong>お休みなさい</strong> ・ <strong>お帰りなさい</strong></li>
+    </ul>
+
+    <p class="card-note">注：动词旁的 ③④ 圆圈数字为课堂讲义原始标注，本页予以保留。</p>
+  </div>
+</div>
+
+<!-- ========== 8. 二重敬語 ========== -->
+<div class="card cat-double" id="sec-double">
+  <div class="card-header light-text">
+    <span class="lesson">易错点</span>
+    <span class="title">二重敬語与敬語連結</span>
+    <button class="shot-btn" type="button" title="下载该卡片为图片" aria-label="下载该卡片为图片">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+        <circle cx="12" cy="13" r="4"></circle>
+      </svg>
+    </button>
+  </div>
+  <div class="card-body">
+    <h4>① 二重敬語（同类敬語叠加，应避免）</h4>
+    <div class="warn">
+      <strong>尊敬語 ＋ 尊敬語：</strong><span class="bad">✗</span> 森さんが企画案を <strong>お書きになられました</strong>。
+    </div>
+    <div class="warn">
+      <strong>謙譲語 ＋ 謙譲語：</strong><span class="bad">✗</span> 明日、東京へ <strong>お参りします</strong>。
+    </div>
+
+    <h4>② 特例：「言語の揺れ」（约定俗成，习惯上保留）</h4>
+    <div class="ok">
+      <span class="good">✓</span> <strong>拝見いたす</strong>（拝見する ＋ いたす）
+    </div>
+    <div class="ok">
+      <span class="good">✓</span> <strong>お召し上がりになる</strong>（召し上がる ＋ お～になる）
+    </div>
+    <div class="ok">
+      <span class="good">✓</span> <strong>お召し上がりください</strong>（召し上がる ＋ お～ください）
+    </div>
+    <div class="ok">
+      <span class="good">✓</span> <strong>お伺いする</strong>（伺う ＋ お～する）
+    </div>
+
+    <h4>③ 敬語連結（～て～，两个敬語以「て」连接，正确用法）</h4>
+    <ul class="ex-list">
+      <li>お客様が<strong>お待ちになっていらっしゃいます</strong>。</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ========== 9. 常用句型 ========== -->
+<div class="card cat-pattern" id="sec-pattern">
+  <div class="card-header light-text">
+    <span class="lesson">记笔记</span>
+    <span class="title">常用句型总表</span>
+    <button class="shot-btn" type="button" title="下载该卡片为图片" aria-label="下载该卡片为图片">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+        <circle cx="12" cy="13" r="4"></circle>
+      </svg>
+    </button>
+  </div>
+  <div class="card-body">
+    <div class="table-wrap">
+      <table>
+        <tr>
+          <th>分类</th>
+          <th>句型</th>
+          <th>例句</th>
+        </tr>
+        <tr>
+          <td><span class="cat-badge badge-sonkei">尊敬語</span></td>
+          <td>お / ご ～ なさる</td>
+          <td class="cell-example">レジ袋をご利用なさいますか？</td>
+        </tr>
+        <tr>
+          <td><span class="cat-badge badge-sonkei">尊敬語</span></td>
+          <td>～ていらっしゃる / ～ておいでになる</td>
+          <td class="cell-example">森さんでいらっしゃいますか？</td>
+        </tr>
+        <tr>
+          <td><span class="cat-badge badge-kenjo">謙譲語</span></td>
+          <td>お / ご ～ する / 致す</td>
+          <td class="cell-example">いらっしゃいませ。お席にご案内します。お願い致します。</td>
+        </tr>
+        <tr>
+          <td><span class="cat-badge badge-kenjo">謙譲語</span></td>
+          <td>お / ご ～ いただく</td>
+          <td class="cell-example">ご連絡頂きましてありがとうございます。</td>
+        </tr>
+        <tr>
+          <td><span class="cat-badge badge-request">请求</span></td>
+          <td>お / ご ～ ください</td>
+          <td class="cell-example">お待ちください。</td>
+        </tr>
+        <tr>
+          <td><span class="cat-badge badge-request">请求</span></td>
+          <td class="cell-example">～て頂けますか / 頂けませんか / 頂けないでしょうか / 頂けませんでしょうか</td>
+          <td class="cell-example">名前を教えていただけますか。</td>
+        </tr>
+        <tr>
+          <td><span class="cat-badge badge-permit">请求许可</span></td>
+          <td class="cell-example">～させていただく<br>～させていただけませんか</td>
+          <td class="cell-example">私も参加させていただきます。</td>
+        </tr>
+      </table>
+    </div>
+  </div>
+</div>
+
+<footer class="copyright">
+  日语敬語框架 · 根据课堂讲义截图整理 ·
+  <a href="https://github.com/condorheroblog/japanese-verb-conjugation" target="_blank" rel="noopener noreferrer">GitHub 仓库</a>
+</footer>
+
+<script src="public/snapdom-v2.18.0.js"></script>
+<script>
+  (function () {
+    if (!window.snapdom) { console.warn('snapDOM 未加载'); return; }
+
+    // 截取每个 .card 卡片
+    async function snap(el, filename, btn) {
+      if (!el || !window.snapdom) return;
+      const original = btn.disabled;
+      btn.disabled = true;
+      const prevText = btn.getAttribute('aria-label');
+      btn.setAttribute('aria-label', '正在生成图片…');
+      try {
+        const result = await window.snapdom(el, { scale: 2 });
+        await result.download({ format: 'png', filename });
+      } catch (err) {
+        console.error('截图失败：', err);
+        alert('截图失败，请重试。详见控制台。');
+      } finally {
+        btn.disabled = original;
+        btn.setAttribute('aria-label', prevText || '下载为图片');
+      }
+    }
+
+    document.querySelectorAll('.shot-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const card = btn.closest('.card');
+        const id = card && card.id ? card.id : 'card';
+        const filename = `japanese-keigo-${id}.png`;
+        snap(card, filename, btn);
+      });
+    });
+  })();
+</script>
+
+</body>
+</html>
