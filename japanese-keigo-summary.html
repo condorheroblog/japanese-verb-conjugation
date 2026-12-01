@@ -470,6 +470,10 @@
     min-width: 220px;
     text-align: left;
   }
+  td[rowspan] { vertical-align: middle; }
+  tr.emphasis td { background: #fff7e6; }
+  tr.emphasis td:first-child { background: #ffedd1; }
+  tr.emphasis:hover td { background: #fff2d9; }
 
   /* ========== 颜色体系 ========== */
   /* 靛蓝 - 框架总览 */
@@ -596,6 +600,7 @@
     <li><a href="#sec-sonkei">尊敬語（そんけいご）</a></li>
     <li><a href="#sec-kenjo">謙譲語（けんじょうご）I / II</a></li>
     <li><a href="#sec-teinei">丁寧語（ていねいご）</a></li>
+    <li><a href="#sec-teinei-words">丁寧な言い方（改まった表現）</a></li>
     <li><a href="#sec-bika">美化語（びかご）</a></li>
     <li><a href="#sec-irregular">特殊动词敬語对照表</a></li>
     <li><a href="#sec-detail">重点特殊动词详解</a></li>
@@ -748,6 +753,102 @@
       <li>お釣り <strong>でございます</strong>。</li>
       <li>おいしゅう <strong>ございます</strong>。</li>
     </ul>
+  </div>
+</div>
+
+<!-- ========== 4-2. 丁寧な言い方 ========== -->
+<div class="card cat-teinei" id="sec-teinei-words">
+  <div class="card-header light-text">
+    <span class="lesson">分类 3 · 补充</span>
+    <span class="title">丁寧な言い方：日常说法 → 郑重的改口说法</span>
+    <button class="shot-btn" type="button" title="下载该卡片为图片" aria-label="下载该卡片为图片">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+        <circle cx="12" cy="13" r="4"></circle>
+      </svg>
+    </button>
+  </div>
+  <div class="card-body">
+    <p class="card-note">把口语中随意的说法换成郑重、文雅的表达，常用于商务场合、正式文书与致词。</p>
+    <div class="table-wrap">
+      <table>
+        <tr>
+          <th>类别</th>
+          <th>普通の言い方</th>
+          <th>丁寧な言い方</th>
+        </tr>
+        <tr>
+          <td rowspan="10">时间・日期</td>
+          <td>一昨日（おととい）</td>
+          <td>いっさくじつ</td>
+        </tr>
+        <tr>
+          <td>昨日（きのう）</td>
+          <td>さくじつ</td>
+        </tr>
+        <tr>
+          <td>今日（きょう）</td>
+          <td>本日（ほんじつ）</td>
+        </tr>
+        <tr>
+          <td>明日（あした）</td>
+          <td>あす / みょうにち</td>
+        </tr>
+        <tr>
+          <td>明後日（あさって）</td>
+          <td>みょうごにち</td>
+        </tr>
+        <tr>
+          <td>この間（あいだ）</td>
+          <td>先日（せんじつ）</td>
+        </tr>
+        <tr>
+          <td>今（いま）</td>
+          <td>ただいま / 目下（もっか）</td>
+        </tr>
+        <tr class="emphasis">
+          <td>さっき</td>
+          <td>先程（さきほど）</td>
+        </tr>
+        <tr class="emphasis">
+          <td>あとで</td>
+          <td>後程（のちほど）</td>
+        </tr>
+        <tr>
+          <td>今度</td>
+          <td>この度（たび）</td>
+        </tr>
+        <tr>
+          <td rowspan="4">副词・程度</td>
+          <td>すぐ</td>
+          <td>ただちに / 早急（さっきゅう）に</td>
+        </tr>
+        <tr>
+          <td>もう一度</td>
+          <td>再度（ふたたび）</td>
+        </tr>
+        <tr>
+          <td>本当に</td>
+          <td>誠（まこと）に</td>
+        </tr>
+        <tr>
+          <td>もう</td>
+          <td>もはや</td>
+        </tr>
+        <tr>
+          <td rowspan="2">助词・其他</td>
+          <td>から</td>
+          <td>より</td>
+        </tr>
+        <tr>
+          <td>～で（場所）</td>
+          <td>～において</td>
+        </tr>
+      </table>
+    </div>
+    <div class="tip">
+      💡 高亮的两组（さっき <span class="arrow">→</span> 先程、あとで <span class="arrow">→</span> 後程）为讲义中的重点标注。
+    </div>
   </div>
 </div>
 
@@ -1027,32 +1128,29 @@
           <th>例句</th>
         </tr>
         <tr>
-          <td><span class="cat-badge badge-sonkei">尊敬語</span></td>
+          <td rowspan="2"><span class="cat-badge badge-sonkei">尊敬語</span></td>
           <td>お / ご ～ なさる</td>
           <td class="cell-example">レジ袋をご利用なさいますか？</td>
         </tr>
         <tr>
-          <td><span class="cat-badge badge-sonkei">尊敬語</span></td>
           <td>～ていらっしゃる / ～ておいでになる</td>
           <td class="cell-example">森さんでいらっしゃいますか？</td>
         </tr>
         <tr>
-          <td><span class="cat-badge badge-kenjo">謙譲語</span></td>
+          <td rowspan="2"><span class="cat-badge badge-kenjo">謙譲語</span></td>
           <td>お / ご ～ する / 致す</td>
           <td class="cell-example">いらっしゃいませ。お席にご案内します。お願い致します。</td>
         </tr>
         <tr>
-          <td><span class="cat-badge badge-kenjo">謙譲語</span></td>
           <td>お / ご ～ いただく</td>
           <td class="cell-example">ご連絡頂きましてありがとうございます。</td>
         </tr>
         <tr>
-          <td><span class="cat-badge badge-request">请求</span></td>
+          <td rowspan="2"><span class="cat-badge badge-request">请求</span></td>
           <td>お / ご ～ ください</td>
           <td class="cell-example">お待ちください。</td>
         </tr>
         <tr>
-          <td><span class="cat-badge badge-request">请求</span></td>
           <td class="cell-example">～て頂けますか / 頂けませんか / 頂けないでしょうか / 頂けませんでしょうか</td>
           <td class="cell-example">名前を教えていただけますか。</td>
         </tr>
